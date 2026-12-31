@@ -1,0 +1,18 @@
+# 只发布规则和说明，避免工作站初始化文件混入公共仓库。
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/index.json
+!/Rules/
+/Rules/*
+!/Rules/_collab.md
+!/Rules/MEMORY.template
+!/Rules/software.md
+!/Rules/firmware.md
+!/Rules/pcb.md
+!/Rules/3d-models.md
+!/Rules/on-demand/
+/Rules/on-demand/*
+!/Rules/on-demand/_git.md
+!/Rules/on-demand/_discuss.md

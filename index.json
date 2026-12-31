@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "templates": [
+    {
+      "path": "Rules/_collab.md",
+      "kind": "common",
+      "name": "通用协作",
+      "description": "工作区边界、项目日志、信息核实与交接",
+      "version": "1.0.0",
+      "sha256": "c33055ef184de83a1f840d5a942644f8219f23ea7bf8a347b564477f390ddce5"
+    },
+    {
+      "path": "Rules/MEMORY.template",
+      "kind": "entry",
+      "name": "项目记忆入口",
+      "description": "按助手工作区和项目分类生成读取指引",
+      "version": "1.0.0",
+      "sha256": "67c1038df5c2b42701bcac5d5f6a8d9f37db87b28d65c29af3ef1a436e982f15"
+    },
+    {
+      "path": "Rules/software.md",
+      "kind": "category",
+      "name": "软件开发",
+      "description": "修改范围、构建、界面与接口验证",
+      "version": "1.0.0",
+      "sha256": "16a0b94bff2f34650aa25784f620fbee27dc23d54ead78d5284c25538e3ebb54"
+    },
+    {
+      "path": "Rules/firmware.md",
+      "kind": "category",
+      "name": "固件开发",
+      "description": "硬件版本、目标配置、烧录与发布边界",
+      "version": "1.0.0",
+      "sha256": "7eb9a33ee3a286b7951fc2069105b27a17b2e6ac96444cc4bd7b7b1bd89a7c28"
+    },
+    {
+      "path": "Rules/pcb.md",
+      "kind": "category",
+      "name": "PCB 设计与审查",
+      "description": "器件选型、参数依据、工程与制造检查",
+      "version": "1.0.0",
+      "sha256": "8de093c323d9b4554d1f3b6c941bdeaa05b279d1271e0764557f83ea3e8fe16e"
+    },
+    {
+      "path": "Rules/3d-models.md",
+      "kind": "category",
+      "name": "3D 建模与装配",
+      "description": "尺寸基准、公差、干涉检查与导出复核",
+      "version": "1.0.0",
+      "sha256": "6d62929f0a4ba043d1041f49d00b612780914cfabcf2931c4622f31489e32cb9"
+    },
+    {
+      "path": "Rules/on-demand/_git.md",
+      "kind": "on-demand",
+      "name": "Git 操作",
+      "description": "工作区保护、提交策略与远端同步",
+      "version": "1.0.0",
+      "sha256": "7f09e9c9b71e565d3d0885c253a4c95ec136ec86bd9751246eefc8af8fb5f483"
+    },
+    {
+      "path": "Rules/on-demand/_discuss.md",
+      "kind": "on-demand",
+      "name": "多助手讨论",
+      "description": "按需启用的提案、评审与结论交接",
+      "version": "1.0.0",
+      "sha256": "396e61a6bb5a64461dbe95bf9b4bfa56319e4ae165eee5b3c1716f80957d1ad6"
+    }
+  ]
+}
